@@ -232,6 +232,11 @@
           "date": "2026-11-23",
           "close": 135800.0,
           "return_pct": -4.702
+        },
+        "5": {
+          "date": "2026-11-27",
+          "close": 142500.0,
+          "return_pct": 0.0
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -251,6 +256,11 @@
           "date": "2026-11-23",
           "close": 36800.0,
           "return_pct": -4.54
+        },
+        "5": {
+          "date": "2026-11-27",
+          "close": 39150.0,
+          "return_pct": 1.556
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -270,6 +280,11 @@
           "date": "2026-11-23",
           "close": 137000.0,
           "return_pct": -1.722
+        },
+        "5": {
+          "date": "2026-11-27",
+          "close": 131100.0,
+          "return_pct": -5.954
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -455,7 +470,13 @@
       "suggested_entry": 147800,
       "target": 156600,
       "stop": 141500,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 142500.0,
+          "return_pct": -3.586
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -468,7 +489,13 @@
       "suggested_entry": 128300,
       "target": 140100,
       "stop": 119800,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 129100.0,
+          "return_pct": 0.624
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -481,7 +508,13 @@
       "suggested_entry": 38750,
       "target": 40900,
       "stop": 37200,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-11-27",
+          "close": 39150.0,
+          "return_pct": 1.032
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -522,7 +555,46 @@
       "stop": 28000,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-11-30",
+      "rank": 1,
+      "ticker": "001040",
+      "name": "CJ",
+      "reference_date": "2026-11-27",
+      "reference_close": 129600.0,
+      "suggested_entry": 129600,
+      "target": 138000,
+      "stop": 123600,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-11-30",
+      "rank": 2,
+      "ticker": "326030",
+      "name": "SK바이오팜",
+      "reference_date": "2026-11-27",
+      "reference_close": 97500.0,
+      "suggested_entry": 97500,
+      "target": 104400,
+      "stop": 92500,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-11-30",
+      "rank": 3,
+      "ticker": "020150",
+      "name": "롯데에너지머티리얼즈",
+      "reference_date": "2026-11-27",
+      "reference_close": 42400.0,
+      "suggested_entry": 42400,
+      "target": 47400,
+      "stop": 38850,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-11-27T09:25:46.736648+09:00"
+  "updated_at": "2026-11-30T13:25:15.867275+09:00"
 }
