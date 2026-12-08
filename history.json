@@ -664,6 +664,11 @@
           "date": "2026-12-01",
           "close": 132200.0,
           "return_pct": 2.006
+        },
+        "5": {
+          "date": "2026-12-07",
+          "close": 139900.0,
+          "return_pct": 7.948
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -683,6 +688,11 @@
           "date": "2026-12-01",
           "close": 92500.0,
           "return_pct": -5.128
+        },
+        "5": {
+          "date": "2026-12-07",
+          "close": 91400.0,
+          "return_pct": -6.256
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -702,6 +712,11 @@
           "date": "2026-12-01",
           "close": 43250.0,
           "return_pct": 2.005
+        },
+        "5": {
+          "date": "2026-12-07",
+          "close": 42800.0,
+          "return_pct": 0.943
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -830,7 +845,13 @@
       "suggested_entry": 27550,
       "target": 29750,
       "stop": 26000,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-07",
+          "close": 25000.0,
+          "return_pct": -9.256
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -843,7 +864,13 @@
       "suggested_entry": 54700,
       "target": 58900,
       "stop": 51700,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-07",
+          "close": 49550.0,
+          "return_pct": -9.415
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -856,7 +883,13 @@
       "suggested_entry": 87900,
       "target": 94000,
       "stop": 83500,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-07",
+          "close": 89800.0,
+          "return_pct": 2.162
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -897,7 +930,46 @@
       "stop": 62000,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-08",
+      "rank": 1,
+      "ticker": "078930",
+      "name": "GS",
+      "reference_date": "2026-12-07",
+      "reference_close": 89000.0,
+      "suggested_entry": 89000,
+      "target": 96900,
+      "stop": 83300,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-08",
+      "rank": 2,
+      "ticker": "000880",
+      "name": "한화",
+      "reference_date": "2026-12-07",
+      "reference_close": 89800.0,
+      "suggested_entry": 89800,
+      "target": 96900,
+      "stop": 84700,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-08",
+      "rank": 3,
+      "ticker": "006360",
+      "name": "GS건설",
+      "reference_date": "2026-12-07",
+      "reference_close": 32300.0,
+      "suggested_entry": 32300,
+      "target": 35250,
+      "stop": 30200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-12-07T13:29:21.936088+09:00"
+  "updated_at": "2026-12-08T17:25:32.000622+09:00"
 }
