@@ -974,7 +974,13 @@
       "suggested_entry": 89000,
       "target": 96900,
       "stop": 83300,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 91100.0,
+          "return_pct": 2.36
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -987,7 +993,13 @@
       "suggested_entry": 89800,
       "target": 96900,
       "stop": 84700,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 96100.0,
+          "return_pct": 7.016
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1000,7 +1012,13 @@
       "suggested_entry": 32300,
       "target": 35250,
       "stop": 30200,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-09",
+          "close": 32100.0,
+          "return_pct": -0.619
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1041,7 +1059,46 @@
       "stop": 147100,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-10",
+      "rank": 1,
+      "ticker": "000880",
+      "name": "한화",
+      "reference_date": "2026-12-09",
+      "reference_close": 96100.0,
+      "suggested_entry": 96100,
+      "target": 104300,
+      "stop": 90200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-10",
+      "rank": 2,
+      "ticker": "078930",
+      "name": "GS",
+      "reference_date": "2026-12-09",
+      "reference_close": 91100.0,
+      "suggested_entry": 91100,
+      "target": 99300,
+      "stop": 85200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-10",
+      "rank": 3,
+      "ticker": "004020",
+      "name": "현대제철",
+      "reference_date": "2026-12-09",
+      "reference_close": 31500.0,
+      "suggested_entry": 31500,
+      "target": 33500,
+      "stop": 30050,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-12-09T16:48:39.861731+09:00"
+  "updated_at": "2026-12-10T20:28:54.216883+09:00"
 }
