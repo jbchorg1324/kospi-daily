@@ -1,25 +1,38 @@
 {
-  "updated_at": "2026-12-16T01:55:40.367487+09:00",
-  "total_signals": 60,
-  "new_signals": 3,
+  "updated_at": "2026-12-16T19:19:10.640281+09:00",
+  "total_signals": 61,
+  "new_signals": 1,
   "stats": {
     "1": {
-      "evaluated": 54,
-      "average_return_pct": 0.272,
-      "positive_rate_pct": 53.7
+      "evaluated": 57,
+      "average_return_pct": 0.144,
+      "positive_rate_pct": 50.9
     },
     "5": {
-      "evaluated": 42,
-      "average_return_pct": -0.31,
-      "positive_rate_pct": 42.9
+      "evaluated": 45,
+      "average_return_pct": -0.836,
+      "positive_rate_pct": 40.0
     },
     "20": {
-      "evaluated": 0,
-      "average_return_pct": null,
-      "positive_rate_pct": null
+      "evaluated": 3,
+      "average_return_pct": 5.413,
+      "positive_rate_pct": 66.7
     }
   },
   "recent": [
+    {
+      "signal_date": "2026-12-16",
+      "rank": 1,
+      "ticker": "280360",
+      "name": "롯데웰푸드",
+      "reference_date": "2026-12-15",
+      "reference_close": 147900.0,
+      "suggested_entry": 147900,
+      "target": 159000,
+      "stop": 140000,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
     {
       "signal_date": "2026-12-16",
       "rank": 3,
@@ -69,7 +82,13 @@
       "suggested_entry": 73300,
       "target": 76700,
       "stop": 70800,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-15",
+          "close": 70500.0,
+          "return_pct": -3.82
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -82,7 +101,13 @@
       "suggested_entry": 150900,
       "target": 162400,
       "stop": 142600,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-15",
+          "close": 147900.0,
+          "return_pct": -1.988
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -95,7 +120,13 @@
       "suggested_entry": 154400,
       "target": 166700,
       "stop": 145600,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-15",
+          "close": 153300.0,
+          "return_pct": -0.712
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -284,6 +315,11 @@
           "date": "2026-12-09",
           "close": 32100.0,
           "return_pct": -0.619
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 29300.0,
+          "return_pct": -9.288
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -303,6 +339,11 @@
           "date": "2026-12-09",
           "close": 96100.0,
           "return_pct": 7.016
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 88800.0,
+          "return_pct": -1.114
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -322,6 +363,11 @@
           "date": "2026-12-09",
           "close": 91100.0,
           "return_pct": 2.36
+        },
+        "5": {
+          "date": "2026-12-15",
+          "close": 76400.0,
+          "return_pct": -14.157
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -586,30 +632,6 @@
           "date": "2026-12-08",
           "close": 152100.0,
           "return_pct": -1.553
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-01",
-      "rank": 1,
-      "ticker": "071050",
-      "name": "한국금융지주",
-      "reference_date": "2026-11-30",
-      "reference_close": 160000.0,
-      "suggested_entry": 160000,
-      "target": 170600,
-      "stop": 152400,
-      "horizons": {
-        "1": {
-          "date": "2026-12-02",
-          "close": 158200.0,
-          "return_pct": -1.125
-        },
-        "5": {
-          "date": "2026-12-08",
-          "close": 152900.0,
-          "return_pct": -4.438
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
