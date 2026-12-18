@@ -195,6 +195,11 @@
           "date": "2026-11-26",
           "close": 133300.0,
           "return_pct": -4.239
+        },
+        "20": {
+          "date": "2026-12-17",
+          "close": 144200.0,
+          "return_pct": 3.592
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -219,6 +224,11 @@
           "date": "2026-11-26",
           "close": 89400.0,
           "return_pct": -6.485
+        },
+        "20": {
+          "date": "2026-12-17",
+          "close": 79000.0,
+          "return_pct": -17.364
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -243,6 +253,11 @@
           "date": "2026-11-26",
           "close": 35650.0,
           "return_pct": -7.161
+        },
+        "20": {
+          "date": "2026-12-17",
+          "close": 36250.0,
+          "return_pct": -5.599
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -1198,6 +1213,11 @@
           "date": "2026-12-11",
           "close": 91700.0,
           "return_pct": -4.579
+        },
+        "5": {
+          "date": "2026-12-17",
+          "close": 90800.0,
+          "return_pct": -5.515
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -1217,6 +1237,11 @@
           "date": "2026-12-11",
           "close": 84500.0,
           "return_pct": -7.245
+        },
+        "5": {
+          "date": "2026-12-17",
+          "close": 72600.0,
+          "return_pct": -20.307
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -1234,6 +1259,11 @@
       "horizons": {
         "1": {
           "date": "2026-12-11",
+          "close": 29450.0,
+          "return_pct": -6.508
+        },
+        "5": {
+          "date": "2026-12-17",
           "close": 29450.0,
           "return_pct": -6.508
         }
@@ -1364,7 +1394,13 @@
       "suggested_entry": 52300,
       "target": 55600,
       "stop": 49900,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-17",
+          "close": 53300.0,
+          "return_pct": 1.912
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1377,7 +1413,13 @@
       "suggested_entry": 28300,
       "target": 29600,
       "stop": 27400,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-17",
+          "close": 27500.0,
+          "return_pct": -2.827
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1390,7 +1432,13 @@
       "suggested_entry": 102100,
       "target": 107900,
       "stop": 98000,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-17",
+          "close": 94400.0,
+          "return_pct": -7.542
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1403,7 +1451,13 @@
       "suggested_entry": 147900,
       "target": 159000,
       "stop": 140000,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-17",
+          "close": 144200.0,
+          "return_pct": -2.502
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -1444,7 +1498,46 @@
       "stop": 48900,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-18",
+      "rank": 1,
+      "ticker": "011170",
+      "name": "롯데케미칼",
+      "reference_date": "2026-12-17",
+      "reference_close": 53300.0,
+      "suggested_entry": 53300,
+      "target": 57300,
+      "stop": 50400,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-18",
+      "rank": 2,
+      "ticker": "066570",
+      "name": "LG전자",
+      "reference_date": "2026-12-17",
+      "reference_close": 161500.0,
+      "suggested_entry": 161500,
+      "target": 174600,
+      "stop": 152100,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-18",
+      "rank": 3,
+      "ticker": "028050",
+      "name": "삼성E&A",
+      "reference_date": "2026-12-17",
+      "reference_close": 68400.0,
+      "suggested_entry": 68400,
+      "target": 73000,
+      "stop": 65100,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-12-17T12:27:44.999999+09:00"
+  "updated_at": "2026-12-18T11:34:50.973558+09:00"
 }
