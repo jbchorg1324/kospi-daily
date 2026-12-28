@@ -1962,7 +1962,46 @@
       "stop": 78800,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-28",
+      "rank": 1,
+      "ticker": "000270",
+      "name": "기아",
+      "reference_date": "2026-12-24",
+      "reference_close": 111500.0,
+      "suggested_entry": 111500,
+      "target": 117000,
+      "stop": 107600,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-28",
+      "rank": 2,
+      "ticker": "004020",
+      "name": "현대제철",
+      "reference_date": "2026-12-24",
+      "reference_close": 31600.0,
+      "suggested_entry": 31600,
+      "target": 33500,
+      "stop": 30200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-28",
+      "rank": 3,
+      "ticker": "016360",
+      "name": "삼성증권",
+      "reference_date": "2026-12-24",
+      "reference_close": 81700.0,
+      "suggested_entry": 81700,
+      "target": 85800,
+      "stop": 78800,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-12-25T12:17:27.875929+09:00"
+  "updated_at": "2026-12-28T12:02:47.608793+09:00"
 }

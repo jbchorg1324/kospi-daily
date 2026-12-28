@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T12:17:27.875929+09:00",
-  "total_signals": 82,
+  "updated_at": "2026-12-28T12:02:47.608793+09:00",
+  "total_signals": 85,
   "new_signals": 3,
   "stats": {
     "1": {
@@ -20,6 +20,45 @@
     }
   },
   "recent": [
+    {
+      "signal_date": "2026-12-28",
+      "rank": 3,
+      "ticker": "016360",
+      "name": "삼성증권",
+      "reference_date": "2026-12-24",
+      "reference_close": 81700.0,
+      "suggested_entry": 81700,
+      "target": 85800,
+      "stop": 78800,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-28",
+      "rank": 2,
+      "ticker": "004020",
+      "name": "현대제철",
+      "reference_date": "2026-12-24",
+      "reference_close": 31600.0,
+      "suggested_entry": 31600,
+      "target": 33500,
+      "stop": 30200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-28",
+      "rank": 1,
+      "ticker": "000270",
+      "name": "기아",
+      "reference_date": "2026-12-24",
+      "reference_close": 111500.0,
+      "suggested_entry": 111500,
+      "target": 117000,
+      "stop": 107600,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
     {
       "signal_date": "2026-12-25",
       "rank": 3,
@@ -538,78 +577,6 @@
           "date": "2026-12-21",
           "close": 137200.0,
           "return_pct": -9.079
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-14",
-      "rank": 1,
-      "ticker": "267250",
-      "name": "HD현대",
-      "reference_date": "2026-12-11",
-      "reference_close": 154400.0,
-      "suggested_entry": 154400,
-      "target": 166700,
-      "stop": 145600,
-      "horizons": {
-        "1": {
-          "date": "2026-12-15",
-          "close": 153300.0,
-          "return_pct": -0.712
-        },
-        "5": {
-          "date": "2026-12-21",
-          "close": 147800.0,
-          "return_pct": -4.275
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-11",
-      "rank": 3,
-      "ticker": "004020",
-      "name": "현대제철",
-      "reference_date": "2026-12-10",
-      "reference_close": 31050.0,
-      "suggested_entry": 31050,
-      "target": 33050,
-      "stop": 29650,
-      "horizons": {
-        "1": {
-          "date": "2026-12-14",
-          "close": 30250.0,
-          "return_pct": -2.576
-        },
-        "5": {
-          "date": "2026-12-18",
-          "close": 29700.0,
-          "return_pct": -4.348
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-11",
-      "rank": 2,
-      "ticker": "139480",
-      "name": "이마트",
-      "reference_date": "2026-12-10",
-      "reference_close": 74900.0,
-      "suggested_entry": 74900,
-      "target": 78400,
-      "stop": 72400,
-      "horizons": {
-        "1": {
-          "date": "2026-12-14",
-          "close": 74500.0,
-          "return_pct": -0.534
-        },
-        "5": {
-          "date": "2026-12-18",
-          "close": 68600.0,
-          "return_pct": -8.411
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
