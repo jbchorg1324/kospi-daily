@@ -1,25 +1,64 @@
 {
-  "updated_at": "2026-12-29T13:48:16.736320+09:00",
-  "total_signals": 88,
+  "updated_at": "2026-12-30T12:40:43.839515+09:00",
+  "total_signals": 91,
   "new_signals": 3,
   "stats": {
     "1": {
-      "evaluated": 82,
-      "average_return_pct": 0.259,
-      "positive_rate_pct": 51.2
+      "evaluated": 85,
+      "average_return_pct": 0.21,
+      "positive_rate_pct": 50.6
     },
     "5": {
-      "evaluated": 67,
-      "average_return_pct": -1.654,
-      "positive_rate_pct": 35.8
+      "evaluated": 70,
+      "average_return_pct": -1.3,
+      "positive_rate_pct": 37.1
     },
     "20": {
-      "evaluated": 27,
-      "average_return_pct": -2.273,
-      "positive_rate_pct": 29.6
+      "evaluated": 30,
+      "average_return_pct": -1.945,
+      "positive_rate_pct": 30.0
     }
   },
   "recent": [
+    {
+      "signal_date": "2026-12-30",
+      "rank": 3,
+      "ticker": "000720",
+      "name": "현대건설",
+      "reference_date": "2026-12-29",
+      "reference_close": 93300.0,
+      "suggested_entry": 93300,
+      "target": 99400,
+      "stop": 88900,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-30",
+      "rank": 2,
+      "ticker": "047810",
+      "name": "한국항공우주",
+      "reference_date": "2026-12-29",
+      "reference_close": 113500.0,
+      "suggested_entry": 113500,
+      "target": 120900,
+      "stop": 108200,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2026-12-30",
+      "rank": 1,
+      "ticker": "009830",
+      "name": "한화솔루션",
+      "reference_date": "2026-12-29",
+      "reference_close": 27200.0,
+      "suggested_entry": 27200,
+      "target": 28950,
+      "stop": 25950,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
     {
       "signal_date": "2026-12-29",
       "rank": 3,
@@ -69,7 +108,13 @@
       "suggested_entry": 81700,
       "target": 85800,
       "stop": 78800,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-29",
+          "close": 80300.0,
+          "return_pct": -1.714
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -82,7 +127,13 @@
       "suggested_entry": 31600,
       "target": 33500,
       "stop": 30200,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-29",
+          "close": 31750.0,
+          "return_pct": 0.475
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -95,7 +146,13 @@
       "suggested_entry": 111500,
       "target": 117000,
       "stop": 107600,
-      "horizons": {},
+      "horizons": {
+        "1": {
+          "date": "2026-12-29",
+          "close": 109100.0,
+          "return_pct": -2.152
+        }
+      },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     },
     {
@@ -341,6 +398,11 @@
           "date": "2026-12-22",
           "close": 56200.0,
           "return_pct": 6.844
+        },
+        "5": {
+          "date": "2026-12-29",
+          "close": 60400.0,
+          "return_pct": 14.829
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -360,6 +422,11 @@
           "date": "2026-12-22",
           "close": 72000.0,
           "return_pct": 0.279
+        },
+        "5": {
+          "date": "2026-12-29",
+          "close": 71600.0,
+          "return_pct": -0.279
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -379,6 +446,11 @@
           "date": "2026-12-22",
           "close": 167600.0,
           "return_pct": 3.649
+        },
+        "5": {
+          "date": "2026-12-29",
+          "close": 170200.0,
+          "return_pct": 5.257
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
@@ -523,78 +595,6 @@
           "date": "2026-12-24",
           "close": 57800.0,
           "return_pct": 3.957
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-16",
-      "rank": 1,
-      "ticker": "280360",
-      "name": "롯데웰푸드",
-      "reference_date": "2026-12-15",
-      "reference_close": 147900.0,
-      "suggested_entry": 147900,
-      "target": 159000,
-      "stop": 140000,
-      "horizons": {
-        "1": {
-          "date": "2026-12-17",
-          "close": 144200.0,
-          "return_pct": -2.502
-        },
-        "5": {
-          "date": "2026-12-23",
-          "close": 147000.0,
-          "return_pct": -0.609
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-16",
-      "rank": 3,
-      "ticker": "069620",
-      "name": "대웅제약",
-      "reference_date": "2026-12-14",
-      "reference_close": 102100.0,
-      "suggested_entry": 102100,
-      "target": 107900,
-      "stop": 98000,
-      "horizons": {
-        "1": {
-          "date": "2026-12-17",
-          "close": 94400.0,
-          "return_pct": -7.542
-        },
-        "5": {
-          "date": "2026-12-23",
-          "close": 100400.0,
-          "return_pct": -1.665
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-16",
-      "rank": 2,
-      "ticker": "015760",
-      "name": "한국전력",
-      "reference_date": "2026-12-14",
-      "reference_close": 28300.0,
-      "suggested_entry": 28300,
-      "target": 29600,
-      "stop": 27400,
-      "horizons": {
-        "1": {
-          "date": "2026-12-17",
-          "close": 27500.0,
-          "return_pct": -2.827
-        },
-        "5": {
-          "date": "2026-12-23",
-          "close": 27150.0,
-          "return_pct": -4.064
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
