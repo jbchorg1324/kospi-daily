@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T12:47:51.245572+09:00",
-  "total_signals": 94,
+  "updated_at": "2027-01-01T12:54:32.566333+09:00",
+  "total_signals": 97,
   "new_signals": 3,
   "stats": {
     "1": {
@@ -20,6 +20,45 @@
     }
   },
   "recent": [
+    {
+      "signal_date": "2027-01-01",
+      "rank": 3,
+      "ticker": "139480",
+      "name": "이마트",
+      "reference_date": "2026-12-30",
+      "reference_close": 77200.0,
+      "suggested_entry": 77200,
+      "target": 80500,
+      "stop": 74800,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2027-01-01",
+      "rank": 2,
+      "ticker": "020150",
+      "name": "롯데에너지머티리얼즈",
+      "reference_date": "2026-12-30",
+      "reference_close": 51500.0,
+      "suggested_entry": 51500,
+      "target": 56000,
+      "stop": 48300,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2027-01-01",
+      "rank": 1,
+      "ticker": "009830",
+      "name": "한화솔루션",
+      "reference_date": "2026-12-30",
+      "reference_close": 27300.0,
+      "suggested_entry": 27300,
+      "target": 29100,
+      "stop": 26000,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
     {
       "signal_date": "2026-12-31",
       "rank": 3,
@@ -523,78 +562,6 @@
           "date": "2026-12-29",
           "close": 170200.0,
           "return_pct": 5.257
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-18",
-      "rank": 3,
-      "ticker": "028050",
-      "name": "삼성E&A",
-      "reference_date": "2026-12-17",
-      "reference_close": 68400.0,
-      "suggested_entry": 68400,
-      "target": 73000,
-      "stop": 65100,
-      "horizons": {
-        "1": {
-          "date": "2026-12-21",
-          "close": 72200.0,
-          "return_pct": 5.556
-        },
-        "5": {
-          "date": "2026-12-28",
-          "close": 69300.0,
-          "return_pct": 1.316
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-18",
-      "rank": 2,
-      "ticker": "066570",
-      "name": "LG전자",
-      "reference_date": "2026-12-17",
-      "reference_close": 161500.0,
-      "suggested_entry": 161500,
-      "target": 174600,
-      "stop": 152100,
-      "horizons": {
-        "1": {
-          "date": "2026-12-21",
-          "close": 168600.0,
-          "return_pct": 4.396
-        },
-        "5": {
-          "date": "2026-12-28",
-          "close": 170000.0,
-          "return_pct": 5.263
-        }
-      },
-      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
-    },
-    {
-      "signal_date": "2026-12-18",
-      "rank": 1,
-      "ticker": "011170",
-      "name": "롯데케미칼",
-      "reference_date": "2026-12-17",
-      "reference_close": 53300.0,
-      "suggested_entry": 53300,
-      "target": 57300,
-      "stop": 50400,
-      "horizons": {
-        "1": {
-          "date": "2026-12-21",
-          "close": 52200.0,
-          "return_pct": -2.064
-        },
-        "5": {
-          "date": "2026-12-28",
-          "close": 59800.0,
-          "return_pct": 12.195
         }
       },
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."

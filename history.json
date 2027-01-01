@@ -2280,7 +2280,46 @@
       "stop": 74800,
       "horizons": {},
       "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2027-01-01",
+      "rank": 1,
+      "ticker": "009830",
+      "name": "한화솔루션",
+      "reference_date": "2026-12-30",
+      "reference_close": 27300.0,
+      "suggested_entry": 27300,
+      "target": 29100,
+      "stop": 26000,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2027-01-01",
+      "rank": 2,
+      "ticker": "020150",
+      "name": "롯데에너지머티리얼즈",
+      "reference_date": "2026-12-30",
+      "reference_close": 51500.0,
+      "suggested_entry": 51500,
+      "target": 56000,
+      "stop": 48300,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
+    },
+    {
+      "signal_date": "2027-01-01",
+      "rank": 3,
+      "ticker": "139480",
+      "name": "이마트",
+      "reference_date": "2026-12-30",
+      "reference_close": 77200.0,
+      "suggested_entry": 77200,
+      "target": 80500,
+      "stop": 74800,
+      "horizons": {},
+      "tracking_note": "추천 생성일 이후 1/5/20거래일 종가 변화. 매매 체결 결과 아님."
     }
   ],
-  "updated_at": "2026-12-31T12:47:51.245572+09:00"
+  "updated_at": "2027-01-01T12:54:32.566333+09:00"
 }
